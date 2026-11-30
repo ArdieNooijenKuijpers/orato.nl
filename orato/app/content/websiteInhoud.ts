@@ -140,7 +140,7 @@ export const websiteInhoud: {
       // bij de allerlaatste datum. De datum verschijnt automatisch ook in het
       // inschrijfformulier.
       data: [
-        "Woensdag 31 maart 2027 | 9.30 - 16.30 u",
+        "Woensdag 31 maart 2027 | 9.30 - 17.30 u",
         "Donderdag 1 juli 2027 | 9.30 - 17.30 u",
         "Maandag 8 november 2027 | 9.30 - 17.30 u",
       ],
