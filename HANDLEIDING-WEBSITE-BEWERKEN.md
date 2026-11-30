@@ -113,7 +113,7 @@ Een datum moet precies deze vorm hebben:
 "Vrijdag 26 juni 2026 | 9.30 - 17.30 u",
 ```
 
-Voor een nieuwe datum kopieer je één hele regel, plak je die op de volgende trede en wijzig je dag, datum, jaar en tijd. De datum komt daarna automatisch op de pagina én in het inschrijfformulier.
+Voor een nieuwe datum kopieer je één hele regel, plak je die op de volgende trede en wijzig je dag, datum, jaar en tijd. De datum komt daarna automatisch op de pagina én in het inschrijfformulier en in het kader 'Locatie ZIN'.
 
 Een oude datum verwijderen? Verwijder de hele regel, inclusief de komma. Laat minstens één toekomstige datum staan, anders kan niemand zich inschrijven.
 
