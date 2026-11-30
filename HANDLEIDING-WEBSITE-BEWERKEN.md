@@ -122,7 +122,7 @@ Een oude datum verwijderen? Verwijder de hele regel, inclusief de komma. Laat mi
 Gebruik PDF voor de Speaking Circle-flyer, Algemene voorwaarden en Privacyverklaring.
 
 1. Open de juiste GitHub-map in een nieuw tabblad:
-   - [Speaking Circle-flyers](https://github.com/ArdieNooijenKuijpers/orato.nl/tree/main/orato/public/supervisie)
+   - [Speaking Circle-flyers](https://github.com/ArdieNooijenKuijpers/orato.nl/tree/main/orato/public/presenteren)
    - [Algemene voorwaarden en privacy](https://github.com/ArdieNooijenKuijpers/orato.nl/tree/main/orato/public/downloads)
 2. Klik op **Add file** → **Upload files**.
 3. Sleep de PDF naar het uploadvak of kies hem op je computer.
@@ -139,17 +139,17 @@ In een link wordt elke gewone spatie geschreven als `%20`.
 
 | Bestandsnaam op GitHub | Link in `websiteInhoud.ts` |
 | --- | --- |
-| `Nieuwe flyer 2027.pdf` | `"/supervisie/Nieuwe%20flyer%202027.pdf"` |
+| `Nieuwe flyer 2027.pdf` | `"/presenteren/Nieuwe%20flyer%202027.pdf"` |
 | `Privacy ORATO 2027.pdf` | `"/downloads/Privacy%20ORATO%202027.pdf"` |
 | `Algemene voorwaarden.pdf` | `"/downloads/Algemene%20voorwaarden.pdf"` |
 
 Voorbeeld voor een nieuwe flyer:
 
 ```ts
-flyer: "/supervisie/Nieuwe%20flyer%202027.pdf",
+flyer: "/presenteren/Nieuwe%20flyer%202027.pdf",
 ```
 
-De map vóór de bestandsnaam moet kloppen: `/supervisie/` voor de flyer en `/downloads/` voor voorwaarden/privacy.
+De map vóór de bestandsnaam moet kloppen: `/presenteren/` voor de flyer en `/downloads/` voor voorwaarden/privacy.
 
 ## Foto of video uploaden
 
@@ -157,7 +157,7 @@ Open eerst de juiste map en kies daarna **Add file** → **Upload files**:
 
 - [Coaching-foto’s](https://github.com/ArdieNooijenKuijpers/orato.nl/tree/main/orato/public/coaching)
 - [Presenteren-foto’s](https://github.com/ArdieNooijenKuijpers/orato.nl/tree/main/orato/public/presenteren)
-- [Supervisie-foto’s en flyer](https://github.com/ArdieNooijenKuijpers/orato.nl/tree/main/orato/public/supervisie)
+- [Supervisie-foto’s](https://github.com/ArdieNooijenKuijpers/orato.nl/tree/main/orato/public/supervisie)
 - [Ardie-foto’s en video’s](https://github.com/ArdieNooijenKuijpers/orato.nl/tree/main/orato/public/Ardie)
 
 **Vergeet niet de oude foto te verwijderen!**
