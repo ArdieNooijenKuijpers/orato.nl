@@ -9,9 +9,16 @@ vi.mock("../../../lib/formEmailService", () => ({ sendFormEmails }));
 vi.mock("../../../lib/turnstile", () => ({ verifyTurnstileToken }));
 
 import { POST } from "./route";
+import { inschrijfDataOptions } from "../../../inschrijfformulier/inschrijfData";
+
+const validDate = inschrijfDataOptions[0];
+
+if (!validDate) {
+  throw new Error("Voeg een Speaking Circle-datum toe voordat de API-tests draaien.");
+}
 
 const validPayload = {
-  gekozenDatum: "Vrijdag 26 juni 2026 | 9.30 - 17.30 u",
+  gekozenDatum: validDate,
   naam: "Ada Lovelace",
   email: "ada@example.nl",
   telefoon: "0612345678",
@@ -89,7 +96,7 @@ describe("POST /api/forms/inschrijving", () => {
 
   it("trims and maps valid input, sends the emails, and returns success", async () => {
     const request = requestWithJson({
-      gekozenDatum: " Vrijdag 26 juni 2026 | 9.30 - 17.30 u ",
+      gekozenDatum: ` ${validDate} `,
       naam: " Ada Lovelace ",
       email: " ada@example.nl ",
       telefoon: " 06 12345678 ",
@@ -121,7 +128,7 @@ describe("POST /api/forms/inschrijving", () => {
       highlights: [
         {
           label: "Gekozen datum",
-          value: "Vrijdag 26 juni 2026 | 9.30 - 17.30 u",
+          value: validDate,
         },
         { label: "Naam", value: "Ada Lovelace" },
         { label: "E-mail", value: "ada@example.nl" },
