@@ -22,6 +22,7 @@ Hartelijke groet, Ardie
 
 ## Tech Stack
 
+- Node.js 26.x (configured in Vercel project settings)
 - Next.js 14
 - React 18
 - TypeScript
@@ -43,6 +44,8 @@ Key folders:
 - `orato/lib` -> utility functions
 
 ## Getting Started
+
+Use Node.js 26.x for local development to match the Vercel runtime setting. Vercel applies this setting to new deployments; deployments built before the change retain their previous Node.js version.
 
 ### 1. Install dependencies
 
