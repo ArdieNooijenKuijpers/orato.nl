@@ -132,7 +132,7 @@ export const websiteInhoud: {
       // https://github.com/ArdieNooijenKuijpers/orato.nl/tree/main/orato/public/supervisie
       // Open de link in een nieuw tabblad en kies: Add file > Upload files.
       // Pas alleen de tekst tussen de aanhalingstekens aan; de flyer wordt automatisch getoond.
-      flyer: "/supervisie/Authentiek%20presenteren%20met%20SPEAKING%20CIRCLE%C2%AE%20en%20Relational%20Presence%C2%AE%202026.pdf",
+      flyer: "/supervisie/Authentiek%20presenteren%20met%20SPEAKING%20CIRCLE%C2%AE%20en%20Relational%20Presence%C2%AE%202027.pdf",
       // --- SPEAKING CIRCLE: DATA ---
       // Een datum moet deze vorm houden: "Dinsdag 24 maart 2026 | 9.30 - 17.30 u".
       // Nieuwe datum? Kopieer één regel, plak hem op de volgende trede en
