@@ -47,6 +47,8 @@ Key folders:
 
 Use Node.js 26.x for local development to match the Vercel runtime setting. Vercel applies this setting to new deployments; deployments built before the change retain their previous Node.js version.
 
+The repository includes `mise.toml` and `.nvmrc` for Node.js 26. Use `mise install` with mise, or `nvm install` followed by `nvm use` with nvm. GitHub Actions also runs the tests on Node.js 26.
+
 ### 1. Install dependencies
 
 ```bash
