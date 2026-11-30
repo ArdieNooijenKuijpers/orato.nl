@@ -33,8 +33,8 @@
  * https://github.com/ArdieNooijenKuijpers/orato.nl/tree/main/orato/public
  * Kies daar de juiste map en vervolgens: Add file > Upload files.
  * - coaching = foto's voor Coaching
- * - presenteren = foto's voor Presenteren
- * - supervisie = foto's en Speaking Circle-flyer (PDF)
+ * - presenteren = foto's voor Presenteren en Speaking Circle-flyer (PDF)
+ * - supervisie = foto's voor Supervisie
  * - Ardie = foto's en video's voor Over Ardie
  * - downloads = Algemene voorwaarden en Privacyverklaring (PDF)
  */
@@ -129,10 +129,10 @@ export const websiteInhoud: {
     speakingCircle: {
       // --- SPEAKING CIRCLE: INFORMATIEFLYER ---
       // Upload een nieuwe flyer (PDF) in deze GitHub-map:
-      // https://github.com/ArdieNooijenKuijpers/orato.nl/tree/main/orato/public/supervisie
+      // https://github.com/ArdieNooijenKuijpers/orato.nl/tree/main/orato/public/presenteren
       // Open de link in een nieuw tabblad en kies: Add file > Upload files.
       // Pas alleen de tekst tussen de aanhalingstekens aan; de flyer wordt automatisch getoond.
-      flyer: "/supervisie/Authentiek%20presenteren%20met%20SPEAKING%20CIRCLE%C2%AE%20en%20Relational%20Presence%C2%AE%202027.pdf",
+      flyer: "/presenteren/Authentiek%20presenteren%20met%20SPEAKING%20CIRCLE%C2%AE%20en%20Relational%20Presence%C2%AE%202027.pdf",
       // --- SPEAKING CIRCLE: DATA ---
       // Een datum moet deze vorm houden: "Dinsdag 24 maart 2026 | 9.30 - 17.30 u".
       // Nieuwe datum? Kopieer één regel, plak hem op de volgende trede en
